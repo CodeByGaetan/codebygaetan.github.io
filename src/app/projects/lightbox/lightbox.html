@@ -43,7 +43,7 @@
       @if (project().source; as source) {
         <a class="btn" [href]="source" target="_blank" rel="noopener">Code source</a>
       } @else {
-        <span class="lb-note">Projet privé · démo en ligne</span>
+        <span class="lb-note">{{ project().demo ? 'Projet privé · démo en ligne' : 'Projet privé' }}</span>
       }
     </div>
   </div>
