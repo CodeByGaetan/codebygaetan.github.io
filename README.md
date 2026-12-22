@@ -1,6 +1,6 @@
 # Portfolio — Gaétan La Selve
 
-Personal portfolio of **Gaétan La Selve**, full-stack web & iOS developer — _from concept to production._
+Personal portfolio of **Gaétan La Selve**, full-stack web developer.
 
 🔗 **Live site:** [codebygaetan.fr](https://codebygaetan.fr)
 
@@ -8,7 +8,7 @@ This repository is published as part of my portfolio to showcase my work. It is 
 
 ## Overview
 
-A fast, server-rendered single-page portfolio built with Angular. It presents who I am, the services I offer, a selection of projects (with inline video demos), and a contact form — no back-end of my own, the form is handled by [Web3Forms](https://web3forms.com).
+A fast, server-rendered single-page portfolio built with Angular. It presents a selection of projects (with inline video demos) and a contact form — no back-end of my own, the form is handled by [Web3Forms](https://web3forms.com).
 
 | | |
 |---|---|
@@ -21,12 +21,9 @@ A fast, server-rendered single-page portfolio built with Angular. It presents wh
 
 ## Sections
 
-- **Hero** — intro & headline
-- **About** — background & profile
-- **Services** — what I offer
-- **Stats** — key figures
-- **Projects** — IntuiFit, Lector, Baudy Training, Removerr, Fitime (with device-framed video demos & lightbox)
-- **Contact** — message form
+- **Hero**: name, job title and links
+- **Projects**: IntuiFit, Lector, Baudy Training, Removerr, Fitime (one row each, with a device-framed video preview)
+- **Contact**: message form
 
 ## Local development
 

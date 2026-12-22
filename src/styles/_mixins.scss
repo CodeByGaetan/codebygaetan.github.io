@@ -6,16 +6,8 @@
   box-shadow: 7px 7px 16px var(--shadow-dark), -7px -7px 16px var(--shadow-light);
 }
 
-@mixin raised-sm {
-  box-shadow: 4px 4px 9px var(--shadow-dark), -4px -4px 9px var(--shadow-light);
-}
-
 @mixin inset {
   box-shadow: inset 5px 5px 11px var(--shadow-dark), inset -5px -5px 11px var(--shadow-light);
-}
-
-@mixin inset-sm {
-  box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
 }
 
 // Accent CTA extruded from coloured material: tinted drop-shadow keeps it
@@ -24,31 +16,7 @@
   box-shadow: 6px 6px 16px var(--accent-shadow), -6px -6px 14px var(--accent-hi);
 }
 
-@mixin raised-accent-sm {
-  box-shadow: 4px 4px 10px var(--accent-shadow), -4px -4px 9px var(--accent-hi);
-}
-
 // Pressed state for the accent CTA: carved into its own colour.
 @mixin inset-accent {
   box-shadow: inset 4px 4px 9px var(--accent-shadow-deep), inset -3px -3px 7px var(--accent-hi);
-}
-
-// Section eyebrow label (mono, uppercase, accent dash).
-@mixin eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-
-  &::before {
-    content: "";
-    width: 26px;
-    height: 2px;
-    background: var(--accent);
-    border-radius: 2px;
-  }
 }

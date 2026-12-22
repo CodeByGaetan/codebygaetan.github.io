@@ -1,11 +1,10 @@
-.projects-grid {
+.list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 26px;
+  gap: 34px;
 }
 
 @media (max-width: 920px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
+  .list {
+    gap: 26px;
   }
 }

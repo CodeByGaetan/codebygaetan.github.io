@@ -19,7 +19,6 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  transition: background 0.5s var(--ease), color 0.5s var(--ease);
 }
 
 a {
@@ -46,60 +45,38 @@ video {
 }
 
 section {
-  padding: clamp(70px, 11vh, 130px) 0;
+  padding: 56px 0;
 }
 
-// Section eyebrow label, reused across sections.
-.eyebrow {
-  @include m.eyebrow;
+h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+  margin-bottom: 28px;
 }
 
-// Section header (eyebrow + title + intro), reused across sections.
-.sec-head {
-  margin-bottom: 46px;
-  max-width: 620px;
-
-  h2 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: clamp(2rem, 4vw, 3rem);
-    letter-spacing: -0.025em;
-    line-height: 1.05;
-    margin-top: 16px;
-  }
-
-  p {
-    color: var(--text-soft);
-    margin-top: 14px;
-    font-size: 1.05rem;
-  }
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
-// Tech chips, reused across project cards and the lightbox.
-.tags {
+// Row of buttons, reused across hero and projects.
+.links {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
-}
-
-.tag {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 700;
-  padding: 6px 11px;
-  border-radius: 20px;
-  color: var(--text-soft);
-  @include m.inset-sm;
+  gap: 14px;
 }
 
 // Neumorphic button, reused across hero, projects and contact.
 .btn {
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   border: none;
   cursor: pointer;
-  padding: 16px 28px;
+  padding: 13px 22px;
   border-radius: var(--r-md);
   background: var(--surface);
   color: var(--text);
@@ -118,11 +95,6 @@ section {
     @include m.inset;
   }
 
-  svg {
-    width: 18px;
-    height: 18px;
-  }
-
   // Accent CTA: extruded from accent "material" — solid violet fill with a
   // directional sheen and accent-tinted shadows, so the colour owns its
   // extrusion instead of floating on neutral neumorphic shadows.
@@ -138,6 +110,26 @@ section {
     &:active {
       @include m.inset-accent;
     }
+  }
+}
+
+@media (max-width: 920px) {
+  .wrap {
+    padding: 0 20px;
+  }
+
+  section {
+    padding: 40px 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .links {
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 13px 14px;
   }
 }
 

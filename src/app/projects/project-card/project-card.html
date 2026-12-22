@@ -1,34 +1,29 @@
-<button
-  class="card"
-  type="button"
-  [attr.aria-label]="'Voir le projet ' + project().name"
-  (click)="open.emit()"
-  (mouseenter)="hovered.set(true)"
-  (mouseleave)="hovered.set(false)"
-  (focus)="hovered.set(true)"
-  (blur)="hovered.set(false)"
->
+<article class="card" (pointerenter)="hover($event, true)" (pointerleave)="hover($event, false)">
   <div class="stage">
-    <span class="type-badge">{{ project().badge }}</span>
-    <app-device-frame [project]="project()" [active]="hovered()" />
+    <app-device-frame [project]="project()" [active]="active()" [priority]="priority()" />
   </div>
 
   <div class="body">
-    <h3>
-      {{ project().name }}
-      <span class="arr" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <path d="M7 17 17 7M9 7h8v8" />
-        </svg>
-      </span>
-    </h3>
-    <p>{{ project().description }}</p>
-    @if (project().tags.length) {
-      <div class="tags">
-        @for (tag of project().tags; track tag) {
-          <span class="tag">{{ tag }}</span>
+    <h3>{{ project().name }}</h3>
+    <p class="description">{{ project().description }}</p>
+    <p class="tech">{{ project().tech }}</p>
+
+    @if (project().links.length) {
+      <div class="links">
+        @for (link of project().links; track link.url) {
+          <a
+            class="btn"
+            [class.primary]="$first"
+            [href]="link.url"
+            [attr.aria-label]="link.label + ' : ' + project().name"
+            target="_blank"
+            rel="noopener"
+            >{{ link.label }}</a
+          >
         }
       </div>
+    } @else {
+      <p class="private">Projet privé</p>
     }
   </div>
-</button>
+</article>

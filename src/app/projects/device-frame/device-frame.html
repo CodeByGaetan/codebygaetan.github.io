@@ -1,27 +1,23 @@
-<ng-template #media>
-  <div class="media">
-    <img [src]="project().image" [alt]="project().name" loading="lazy" />
-    @if (project().video; as video) {
-      <video
-        #video
-        class="video"
-        [class.is-active]="active()"
-        [src]="video"
-        muted
-        loop
-        playsinline
-        preload="none"
-      ></video>
-    }
-  </div>
-</ng-template>
-
-@if (project().type === 'mobile') {
-  <div class="phone">
-    <ng-container [ngTemplateOutlet]="media" />
-  </div>
-} @else {
-  <div class="screen">
-    <ng-container [ngTemplateOutlet]="media" />
-  </div>
-}
+<div class="media" [class.media--phone]="project().type === 'mobile'">
+  <img
+    [src]="project().image"
+    [alt]="project().imageAlt"
+    [attr.width]="project().type === 'mobile' ? 640 : 1600"
+    [attr.height]="project().type === 'mobile' ? 1391 : 1000"
+    [attr.loading]="priority() ? 'eager' : 'lazy'"
+    [attr.fetchpriority]="priority() ? 'high' : null"
+  />
+  @if (project().video; as video) {
+    <video
+      #video
+      class="video"
+      [class.is-active]="active()"
+      [src]="video"
+      muted
+      loop
+      playsinline
+      preload="none"
+      aria-hidden="true"
+    ></video>
+  }
+</div>

@@ -4,54 +4,16 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 54px;
-  align-items: center;
+  align-items: start;
 }
 
-.contact-side {
-  h2 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: clamp(2rem, 4vw, 3rem);
-    letter-spacing: -0.025em;
-    line-height: 1.05;
-    margin: 16px 0 18px;
-  }
-
-  p {
-    color: var(--text-soft);
-    font-size: 1.05rem;
-    margin-bottom: 26px;
-  }
-}
-
-.social {
-  display: flex;
-  gap: 14px;
+.intro {
+  color: var(--text-soft);
+  font-size: 1.05rem;
 
   a {
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: var(--surface);
-    color: var(--text-soft);
-    transition: 0.25s var(--ease);
-    @include m.raised-sm;
-
-    &:hover {
-      color: var(--accent);
-      transform: translateY(-3px);
-    }
-
-    &:active {
-      @include m.inset-sm;
-    }
-
-    svg {
-      width: 21px;
-      height: 21px;
-    }
+    color: var(--accent);
+    font-weight: 600;
   }
 }
 
@@ -80,16 +42,12 @@
     background: var(--surface);
     color: var(--text);
     font-family: var(--font-body);
-    font-size: 0.95rem;
+    font-size: 1rem;
     padding: 15px 18px;
     border-radius: var(--r-sm);
     outline: none;
     @include m.inset;
     transition: box-shadow 0.25s var(--ease);
-
-    &::placeholder {
-      color: var(--text-faint);
-    }
 
     &:focus {
       box-shadow: inset 4px 4px 9px var(--shadow-dark), inset -4px -4px 9px var(--shadow-light),
@@ -105,8 +63,8 @@
 
 .error {
   margin-top: 7px;
-  font-size: 0.78rem;
-  color: var(--accent-2);
+  font-size: 0.85rem;
+  color: var(--error);
 }
 
 // Honeypot — visually hidden but still in the DOM for bots.
@@ -139,13 +97,17 @@
   }
 
   &--error {
-    color: var(--accent-2);
+    color: var(--error);
   }
 }
 
 @media (max-width: 920px) {
   .contact {
     grid-template-columns: 1fr;
-    gap: 34px;
+    gap: 26px;
+  }
+
+  .contact-form {
+    padding: 22px;
   }
 }
