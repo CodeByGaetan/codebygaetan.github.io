@@ -1,8 +1,7 @@
 import { Project } from './project.model';
 
 /**
- * Curated projects, in display order. Source of truth for project content;
- * editorial rules (forbidden terms, selection, tone) live in the job-search folder.
+ * Curated projects, in display order. Source of truth for project content.
  */
 export const PROJECTS: Project[] = [
   {
