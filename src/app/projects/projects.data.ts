@@ -48,8 +48,8 @@ export const PROJECTS: Project[] = [
       'Gestion de médiathèque : les films et séries mis à la corbeille sont supprimés après un délai.',
     tech: 'Java, Spring Boot, Angular, Docker',
     image: 'projects/removerr.webp',
-    imageAlt: 'Liste des films dans Removerr',
-    // Image-only: a full video demo is impractical for this self-hosted tool.
+    imageAlt: 'Bibliothèque de films dans Removerr, avec la taille de chaque film et le bouton Corbeille',
+    video: 'projects/removerr.mp4',
     links: [],
   },
   {
