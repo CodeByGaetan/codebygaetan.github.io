@@ -5,6 +5,17 @@ import { Project } from './project.model';
  */
 export const PROJECTS: Project[] = [
   {
+    id: 'pagilo',
+    name: 'Pagilo',
+    type: 'web',
+    description: 'Mise en ligne et partage de pages créées avec Claude ou ChatGPT, sans écrire de code.',
+    tech: 'Java, Spring Boot, Angular, Docker',
+    image: 'projects/pagilo.webp',
+    imageAlt: 'Liste des pages publiées par une coach sportive dans Pagilo',
+    video: 'projects/pagilo.mp4',
+    links: [{ label: 'Voir le site', url: 'https://pagilo.fr' }],
+  },
+  {
     id: 'intuifit',
     name: 'IntuiFit',
     type: 'mobile',
