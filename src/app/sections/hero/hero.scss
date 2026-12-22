@@ -31,8 +31,26 @@ h1 {
   margin-top: 28px;
 }
 
+.btn svg {
+  width: 20px;
+  height: 20px;
+}
+
 @media (max-width: 920px) {
   .hero {
     padding: 56px 0 16px;
+  }
+}
+
+// The three buttons do not fit on one line with their text: keep it for screen
+// readers only.
+@media (max-width: 520px) {
+  .profile span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
